@@ -62,10 +62,10 @@ function App() {
               <StatsCard
                 title="Humidity"
                 value={latest ? `${latest.bmeHum.toFixed(1)} %` : "—"}
-                subtitle={latest && latest.bmeHum >= 30 && latest.bmeHum <= 60 ? "Comfortable range" : "Outside comfort range"}
-                percentage={latest && latest.bmeHum >= 30 && latest.bmeHum <= 60 ? "OK" : "Watch"}
+                subtitle={latest && latest.bmeHum >= 30 && latest.bmeHum <= 66 ? "Comfortable range" : "Outside comfort range"}
+                percentage={latest && latest.bmeHum >= 30 && latest.bmeHum <= 66 ? "OK" : "Watch"}
                 icon={Droplets}
-                trend={latest && latest.bmeHum >= 30 && latest.bmeHum <= 60 ? "up" : "down"}
+                trend={latest && latest.bmeHum >= 30 && latest.bmeHum <= 66 ? "up" : "down"}
                 variant="dark"
               />
               <StatsCard
